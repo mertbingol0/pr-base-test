@@ -1,2 +1,2 @@
 # pr-base-test
-Small test repository
+Tiny test repository
